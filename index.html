@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebView Demo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #2E3440;
+            padding: 120px 24px;
+            min-height: 100vh;
+        }
+        h1 {
+            color: #fff;
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+        p {
+            color: #8f8f8f;
+            font-size: 36px;
+        }
+        button {
+            font-size: 36px;
+            padding: 10px 20px;
+            cursor: pointer;
+            margin-top: 20px;
+            background-color: #4a5568;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+        }
+        button:hover {
+            background-color: #5a6578;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hello</h1>
+    <p>This is inline HTML content displayed in a WebView.</p>
+    <button id="myButton">Click me!</button>
+    
+    <script>
+        document.getElementById('myButton').addEventListener('click', function() {
+            alert('Button clicked!');
+        });
+    </script>
+</body>
+</html>
